@@ -1,0 +1,33 @@
+{
+	"name": "manga-scrapper",
+	"version": "1.0.0",
+	"description": "Manga scraper API for mangasusuku.com — search & chapter image extraction by kenndeclouv",
+	"main": "index.js",
+	"scripts": {
+		"start": "node index.js",
+		"dev": "node --watch index.js"
+	},
+	"keywords": [
+		"manga",
+		"scraper",
+		"api",
+		"cheerio",
+		"puppeteer",
+		"mangasusuku"
+	],
+	"author": {
+		"name": "kenndeclouv",
+		"email": "kenndeclouv@gmail.com"
+	},
+	"license": "ISC",
+	"dependencies": {
+		"cheerio": "^1.2.0",
+		"cors": "^2.8.6",
+		"dotenv": "^17.4.2",
+		"express": "^5.2.1",
+		"mongoose": "^9.5.0",
+		"puppeteer-core": "^24.42.0",
+		"puppeteer-extra": "^3.3.6",
+		"puppeteer-extra-plugin-stealth": "^2.11.2"
+	}
+}
